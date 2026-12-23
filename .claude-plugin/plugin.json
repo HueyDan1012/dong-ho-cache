@@ -1,0 +1,1 @@
+{ "name": "dong-ho-cache", "version": "0.1.0", "description": "Dải phía trên ô nhập prompt: bộ nhớ đệm của phiên chính còn ấm bao lâu, cam khi dưới 5 phút.", "license": "MIT", "types": "./types/index.d.ts" }

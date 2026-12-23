@@ -1,0 +1,5 @@
+{
+  "name": "dong-ho-cache",
+  "owner": { "name": "HueyDan1012" },
+  "plugins": [{ "name": "dong-ho-cache", "source": "./" }]
+}
